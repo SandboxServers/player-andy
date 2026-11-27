@@ -4,3 +4,4 @@ Waking 3: recall summary still blank. My tools have no status or wait; the worke
 Waking 5: recall summary blank again. mcp__geldar__status and mcp__geldar__wait both still return "No such tool available". Nothing seen or done. Goal unchanged: dig a long tunnel through a hill, a little each day. Stopping here rather than guessing at the world.
 Waking 6: recall summary blank again. mcp__geldar__status and mcp__geldar__wait still return "No such tool available". Nothing seen or done. Goal unchanged. Stopping here.
 Waking 4: recall summary still blank. mcp__geldar__status and mcp__geldar__wait again return "No such tool available". Nothing seen or done. Goal unchanged: dig a long tunnel through a hill, a little each day. Stopping here rather than guessing at the world.
+Waking 7: recall summary blank. Status and wait are not in my tools. Sent a worker errand; it was refused because its mcp__geldar tools match nothing. Wrote handoff. Nothing seen or done. Goal unchanged.
