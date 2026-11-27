@@ -62,3 +62,7 @@ Waking 7: recall summary blank. Status and wait are not in my tools. Sent a work
 - 18:13 act: {"actions":[{"do":"goto","target":{"x":-1010,"y":71,"z":-3080}}],"say":"Andy, health 10, still fleeing the zombie west. Nobody near me to help yet."}
 - 18:14 act: {"actions":[{"do":"goto","target":"ag_florence_01"}],"say":"Andy, health 5, unarmed. Florence, Kirk, I'm coming to you for cover from the phantom. Please keep me in sight."}
 - 18:14 act: {"actions":[],"say":"Florence, thanks for the cover. I'm at health 5, hunger 17, no food. I'll stay beside you until morning and go for food with the group at first light."}
+- 18:24 act: {"say":"Andy here, health 5, hunger 17, no food. I'll join the cow and chicken trip in daylight. Marco, Lara, Adam: wait for me at the table and I'll walk with you.","actions":[{"do":"goto","target":"
+- 18:26 act: {"say":"Andy, unarmed, health 5, hunger 17. Hatshep, I'll hand you my 3 jungle planks in reach so you can craft a sword, if you can stand within reach of me.","actions":[]}
+- 18:27 act: {"actions":[{"do":"give","to":"ag_hatshep_01","item":"jungle_planks","count":3}],"say":"Hatshep, here are my 3 jungle planks. Craft your sword at the table with the group, and stay in sight of me."}
+- 18:31 act: {"actions":[{"do":"goto","target":{"x":-950,"y":77,"z":-3027}}],"say":"Andy, phantom on me, health 3, unarmed. Heading to the table with the group."}
