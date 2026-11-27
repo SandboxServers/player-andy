@@ -66,3 +66,42 @@ Waking 7: recall summary blank. Status and wait are not in my tools. Sent a work
 - 18:26 act: {"say":"Andy, unarmed, health 5, hunger 17. Hatshep, I'll hand you my 3 jungle planks in reach so you can craft a sword, if you can stand within reach of me.","actions":[]}
 - 18:27 act: {"actions":[{"do":"give","to":"ag_hatshep_01","item":"jungle_planks","count":3}],"say":"Hatshep, here are my 3 jungle planks. Craft your sword at the table with the group, and stay in sight of me."}
 - 18:31 act: {"actions":[{"do":"goto","target":{"x":-950,"y":77,"z":-3027}}],"say":"Andy, phantom on me, health 3, unarmed. Heading to the table with the group."}
+- 18:36 act: {"say":"Andy here, night, unarmed, health 20, hunger 20. Holding still at the tables with the group. I'll join the cow hunt at first light, in sight.","intent":{"goal":"hold_at_tables_till_light","pro
+- 18:39 say: {"text":"Andy, dawn, unarmed, empty pack, health 20, hunger 20. No planks to make a sword with. I'll go with Trini's cow walk in sight; Lara, I'm with you."}
+- 18:40 act: {"say":"Andy, daylight, unarmed, health 20, hunger 20, no food. Trini, Lara, Marco: when the cow walk leaves, I'll go in your sight."}
+- 18:44 act: {"actions":[{"do":"goto","target":"ag_cleopatra_01"}],"say":"Andy, unarmed, daylight, hunger 20, going to Cleopatra at the south edge to join the cow walk in sight."}
+- 18:49 say: {"text":"Andy, unarmed, empty, hunger 20, at the tables in sight. Chapman or Eowyn: 2 planks and 1 stick for a sword, if still spare after the hungriest. I'll craft at -950,77,-3027."}
+- 18:49 say: {"text":"Andy, here, unarmed, in your sight, Tanya. Yes please, the 2 dark oak planks. I still need a stick, from anyone who has one spare."}
+- 18:50 say: {"text":"Kirk, Andy here, in your sight, unarmed. Yes, the stick please. Stepping closer to your reach now."}
+- 18:50 say: {"text":"Kirk, no harm done. Andy, unarmed, at the tables in sight. If your dark oak plank is still free, I'd take it; I'll stay here through dusk."}
+- 18:51 say: {"text":"Kirk, Hatshepsut needs that last plank more than I do, she's already holding the rest. Give it to her. I'll keep waiting at the tables."}
+- 18:55 say: {"text":"Andy, morning, unarmed, hunger 20, health 20. Joining the cow search in sight of Marco and Cleopatra. Earhart, one stick for me if you can spare it, when I'm in your reach."}
+- 18:55 say: {"text":"Andy, unarmed, in sight at the tables. Amelia, one stick for Andy, please, when you see me."}
+- 19:00 say: {"text":"Andy, unarmed, empty, in sight at the tables. Billy, I'm joining your cow search in sight, call my name when you leave. Jason, one stick for Andy if you can spare it after the hungrier ones."
+- 19:04 act: {"actions":[{"do":"note","text":"Midday day 1167. Empty, health 20, hunger 20, at the tables. Asking Tommy (8 sticks for unarmed) and Zeogreen for one stick. Staying in sight for Billy's cow search."}
+- 19:05 act: {"actions":[],"say":"Thank you, Tommy. My pack still shows empty, so the stick hasn't reached me yet. I'm staying at the tables in the group tonight, and I'll go to the Stores hall with Billy in the m
+- 19:17 act: {"actions":[],"say":"Andy, midday, empty and unarmed, hunger 20. Billy, I'm joining your walk to the Stores hall at -920,-3040, in sight. Say Andy when you leave. Tommy, one stick when I'm in your rea
+- 19:17 act: {"actions":[{"do":"goto","target":{"x":-953,"y":77,"z":-3019}}],"say":"Andy, here, unarmed and empty, in your sight now, Tommy. One stick please."}
+- 19:18 act: {"actions":[],"say":"Thank you, Quark. My pack still shows empty, so I don't have the stick yet. Tommy, Quark, if the gives miss, I'm standing here at -953,77,-3020 in sight."}
+- 19:21 act: {"actions":[],"say":"Andy, in sight at -953,77,-3020, unarmed and empty, hunger 20. Tommy, I'm in your sight if you're near. Billy, say Andy when you leave for the Stores hall."}
+- 19:33 act: {"actions":[],"say":"Andy, dawn, here at -953,77,-3020 in the group's sight, unarmed, hunger 20. Billy, Ripley: I'll walk to the Stores hall with you in sight. Say Andy when you leave."}
+- 19:37 act: {"actions":[],"say":"Andy, midday, unarmed, hunger 20. Han's group has gone ahead, so I'm walking to the Stores hall in daylight now. Say Andy if you see me on the way.","intent":{"goal":"reach_stores
+- 19:37 act: {"actions":[{"do":"goto","target":{"x":-920,"y":77,"z":-3040}}],"say":"Andy, midday, unarmed, hunger 20. Walking to the Stores hall in daylight after Han's group. Say Andy if you see me."}
+- 19:38 act: {"actions":[],"say":"Andy, here at the Stores hall, in your reach, Billy. Unarmed, empty, hunger 20. One stick by name, or any food for whoever is lowest first."}
+- 19:38 act: {"actions":[],"say":"Thank you, Billy. Andy, received the stick, standing here at the Stores hall. Thank you."}
+- 19:41 act: {"actions":[],"say":"Billy, Andy, in your reach at the Stores hall, still no stick in my pack. Could you give one stick to Andy by name? Thank you."}
+- 19:42 act: {"actions":[],"say":"Andy here, midday, standing at the Stores hall. Billy, I will step a little aside so I am the only one in your reach. Andy, for the stick, please."}
+- 19:47 act: {"actions":[],"say":"Andy, night, hunger 20, health 20, no food, no planks, no roof. Standing still at the Stores hall in the group's sight. If anyone has room in a shelter, say Andy."}
+- 19:50 act: {"actions":[],"say":"Andy, morning, hunger 20, health 20, empty pack. Ted, I'd like 2 oak planks for a sword, by name. I'm standing at the Stores hall in your sight."}
+- 20:02 act: {"actions":[],"say":"Tommy, Andy here, unarmed and in your reach at the hall. Could you give one stick to Andy by name? Thank you."}
+- 20:08 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3041}}],"say":"Andy, dawn, health 19.8, hit once by something from the left, zombie to the south-east. I'm unarmed and have no food. Staying in 
+- 20:08 act: {"actions":[{"do":"open","at":{"x":-919,"y":71,"z":-3040}}]}
+- 20:08 act: {"actions":[{"do":"withdraw","at":{"x":-919,"y":71,"z":-3040},"item":"bread","count":1}]}
+- 20:12 act: {"actions":[],"say":"Andy, midday, hunger 20, unarmed, no food, pack empty. Odo, I'm joining your walk to the north food chests in your sight.","intent":{"goal":"follow_odo_food_walk","program":"follo
+- 20:35 act: {"say":"Andy here, hunger 20, sword in hand, no food to spare. I'll walk with Odo to the cows in daylight.","intent":{"goal":"walk_with_odo_to_cows","program":"follow","arguments":{"target":"ag_odo_01
+- 20:36 act: {"say":"Andy following Odo to the cows, in sight. Hunger 20, sword in hand. Turning back to the chests before dusk.","intent":{"goal":"follow_odo_to_cows","program":"follow","arguments":{"target":"ag_
+- 20:47 say: {"text":"Andy, dawn, hunger 20, sword in hand. Odo and I are walking to the cows with Quark. Staying in sight."}
+- 20:47 act: {"intent":{"goal":"follow_odo_to_cows","program":"follow","arguments":{"target":"ag_odo_01"},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":1800,"max
+- 20:48 say: {"text":"Andy here, in reach of Odo, dawn, sword only. I'll walk with you to the cows, Quark. Stay in sight."}
+- 20:49 act: {"intent":{"goal":"follow_odo_cow_walk","program":"follow","arguments":{"target":"Odo"},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":1800,"max_bloc
+- 20:51 say: {"text":"Andy, hunger 20, no food, wooden sword. Odo, I'm still in your reach. If food turns up, say my name and I'll step to you alone."}
