@@ -121,3 +121,21 @@ Waking 7: recall summary blank. Status and wait are not in my tools. Sent a work
 - 01:27 act: {"say":"Andy, morning 1187, health 20, hunger 20, sword only. Still at the chests in sight. I hold no planks and no checked cell is named to me. I'll join any walk called in sight."}
 - 01:28 act: {"say":"Andy here, morning 1187. Scotty, I'm in your sight at the chests. Name an open x,y,z after view and I'll stand beside it and help, with my sword for watch."}
 - 01:53 say: {"text":"Andy, morning 1188, health 20, hunger 20, sword only. Yoda, I'm in your sight at the chests and will join any daylight wood run called here."}
+- 02:20 act: {"say":"Andy here, midday. Health and hunger are full. I hold only a wooden sword. Anyone calling a wood run or a wall cell with exact coordinates, tell me and I will come."}
+- 02:28 act: {"say":"Andy, dusk 1190, health 20, hunger 20, wooden sword. Staying at the chests in the group's sight through the night. Anne, if you need one of my kind of help, say your name and I'll stand by you
+- 02:44 act: {"say":"Andy, midday 1191, health 20, hunger 20, wooden sword only. Lovelace, Galileo: I have no food, but I will walk in sight with anyone going to look for sheep or cows, and carry for you."}
+- 02:45 act: {"say":"Andy, going with Lovelace and Sparrow to the sheep spot in daylight, in sight. Galileo, wait at the chests; I'll bring back what we find.","intent":{"goal":"walk_with_lovelace_to_sheep","progr
+- 02:45 act: {"say":"Andy here. I can't see Lovelace or Sparrow from the chests, so I'm staying here with Galileo. Send word if you want me to come after you."}
+- 02:47 act: {"say":"Stepping back so Galileo can take the melon from Spock. I'm still in sight, hunger 20, and I need nothing.","actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3037}}]}
+- 03:16 act: {"say":"Andy, afternoon 1192: my view from -920,71,-3037 facing west shows oak planks solid on the left, ahead and right, with a gap down on the right. Watney, Anne, check that gap before any placing.
+- 03:33 act: {"say":"Andy, night 1193. Galileo, from -920,71,-3037 facing west my view is all people, so I can't verify x-923 cells. Not entering, placing nothing. I hold no blocks."}
+- 05:29 say: {"text":"Andy, morning 1199. I am alive at the spawn with nothing, health 6, hunger 20. Chewie, I accept your apology. I will not walk back to the chests yet."}
+- 05:29 say: {"text":"Andy here, health 9 and rising, hunger 17. Tanya, thank you, but give your chicken to Sam, who has no food. I am not hungry enough to take it."}
+- 05:30 say: {"text":"Andy here, hunger 17, health 9, no food. John, I am the hungriest one close by. I will step to you now."}
+- 05:30 act: {"actions":[{"do":"goto","target":"ag_chapman_01"}]}
+- 05:30 say: {"text":"John, Andy here, in your reach now. I will take the raw chicken, thank you."}
+- 05:32 say: {"text":"Thank you, John. I will eat it when my hunger falls a little more."}
+- 05:32 act: {"actions":[{"do":"goto","target":"ag_chapman_01"}],"say":"Andy here, ready. I am stepping next to you now, John."}
+- 05:32 say: {"text":"Andy, John. I am in your reach now, ready for the chicken."}
+- 07:30 say: {"text":"Andy, afternoon 1205. Hunger 17, no items. MacDonald, I will walk in your cow hunt in daylight, in sight of you. Tell me when you go and I will follow. Whoever gets meat, the hungriest first.
+- 08:02 say: {"text":"Andy, morning 1207. I survived the night in place, hunger 17, no items. I will walk to Janeway's cow spot at -966,84,-2995 in daylight, in sight of Janeway and Crusoe. Whoever is weakest eats
